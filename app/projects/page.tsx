@@ -7,7 +7,6 @@ import {
   SupplyChainFigure,
 } from "../components/site/ProjectFigures";
 import { ArrowUpRight } from "../components/site/Icons";
-import { asset } from "../lib/asset";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/projects/" },
@@ -208,38 +207,6 @@ export default function Page() {
             </p>
 
             <HiggsFigure />
-          </div>
-        </article>
-
-        <article className="project" id="kubernetes-course">
-          <aside className="project-aside">
-            <div className="project-index">Free course</div>
-            <h2 className="project-title">
-              The Harbour: <em>playable Kubernetes</em>
-            </h2>
-            <div className="project-tags">
-              {["Kubernetes", "Helm", "Terraform", "Argo CD"].map((tag) => (
-                <span className="tag" key={tag}>
-                  {tag}
-                </span>
-              ))}
-            </div>
-          </aside>
-
-          <div className="project-body">
-            <p>
-              An interactive course in which you learn Kubernetes, Helm,
-              Terraform and Argo CD by running a small harbour. You type real
-              commands into a simulated terminal, edit real files, and watch what
-              the cluster does. It runs in your browser: no account, nothing to
-              install.
-            </p>
-            <p>
-              {/* A static page outside the Next.js app, so not a <Link>. */}
-              <a className="btn-ink" href={asset("/courses/kubernetes/index.html")}>
-                Start the course <ArrowUpRight />
-              </a>
-            </p>
           </div>
         </article>
 

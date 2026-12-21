@@ -9,7 +9,8 @@ const links = [
   { href: "/", label: "About", index: "01" },
   { href: "/projects/", label: "Work", index: "02" },
   { href: "/talks/", label: "Talks", index: "03" },
-  { href: "/blog/", label: "Writing", index: "04" },
+  { href: "/courses/", label: "Courses", index: "04" },
+  { href: "/blog/", label: "Writing", index: "05" },
 ];
 
 function isActive(pathname: string, href: string) {

@@ -34,12 +34,13 @@ execFileSync(
 const html = readFileSync(join(from, "index.html"), "utf8");
 const head = `<!-- The Harbour. Copyright (c) 2026 Sam Kaveh. -->
 <meta name="author" content="Sam Kaveh">
+<link rel="icon" href="../../favicon.ico">
 <link rel="canonical" href="${URL}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Harbour: learn Kubernetes, Helm, Terraform and Argo CD">
 <meta property="og:description" content="A free, playable course. Run a small harbour with real commands.">
 <meta property="og:url" content="${URL}">
-<meta property="og:image" content="${URL}assets/thumbs/1.1.jpg">
+<meta property="og:image" content="${new globalThis.URL("../../art/harbour.jpg", URL)}">
 </head>`;
 if (html.split("</head>").length !== 2) throw new Error("index.html has no single </head>");
 writeFileSync(join(to, "index.html"), html.replace("</head>", () => head));
