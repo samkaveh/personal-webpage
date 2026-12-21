@@ -1,0 +1,2 @@
+/* The Harbour (c) 2026 Sam Kaveh */
+(function(){const t=Kit.faults,a=/all=1/.test(globalThis.location?location.search:"all=1"),s=Object.keys(t),i=a?s:s.map(e=>[Math.random(),e]).sort((e,o)=>e[0]-o[0]).map(e=>e[1]).slice(0,5);Course.lesson({id:"shift",title:"Night shift",extra:!0,tier:"practice",ideas:["label","ready","wish"],does:"",steps:i.map(e=>({...t[e],score:!0})),bridge:"The shift is over, and the shop is open. The next shift has other faults in another order."})})();
