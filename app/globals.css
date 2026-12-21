@@ -37,7 +37,6 @@
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: calc(var(--nav-h) + 1.5rem);
   -webkit-text-size-adjust: 100%;
 }
 
@@ -1286,6 +1285,13 @@ i {
   content: "▸";
   color: var(--gold);
   font-size: 0.7rem;
+}
+
+.course-shot,
+.course-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .video-caption {

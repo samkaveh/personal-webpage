@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import InkBackdrop from "./components/site/InkBackdrop";
 import LeafDrift from "./components/site/LeafDrift";
+import CourseFeature from "./components/site/CourseFeature";
 import VideoEmbed from "./components/site/VideoEmbed";
 import { ArrowUpRight, PomegranateMark } from "./components/site/Icons";
 import { asset } from "./lib/asset";
@@ -342,10 +343,28 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="section" id="writing">
+      <section className="section" id="courses">
         <div className="shell">
           <header className="section-head" data-reveal>
             <span className="section-index">04</span>
+            <span className="eyebrow">Free course</span>
+            <span className="section-note">Plays in your browser</span>
+          </header>
+
+          <CourseFeature />
+
+          <p style={{ marginTop: "2rem" }} data-reveal>
+            <Link className="link-quiet" href="/courses/">
+              About the course
+            </Link>
+          </p>
+        </div>
+      </section>
+
+      <section className="section" id="writing">
+        <div className="shell">
+          <header className="section-head" data-reveal>
+            <span className="section-index">05</span>
             <span className="eyebrow">Writing</span>
             <span className="section-note">Occasional notes</span>
           </header>
@@ -380,7 +399,7 @@ export default function Home() {
         <div className="shell contact-inner">
           <div>
             <span className="eyebrow eyebrow--pom" data-reveal>
-              05 — Correspondence
+              06 — Correspondence
             </span>
             <h2 className="contact-title" data-reveal>
               Let’s build something <em>durable and intelligent.</em>

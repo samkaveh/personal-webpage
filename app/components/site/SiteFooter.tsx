@@ -30,6 +30,9 @@ export default function SiteFooter() {
               <Link href="/talks/">Talks</Link>
             </li>
             <li>
+              <Link href="/courses/">Courses</Link>
+            </li>
+            <li>
               <Link href="/blog/">Writing</Link>
             </li>
           </ul>

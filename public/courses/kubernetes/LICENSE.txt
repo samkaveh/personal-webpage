@@ -1,0 +1,14 @@
+The Harbour
+Copyright (c) 2026 Sam Kaveh. All rights reserved.
+https://samkaveh.github.io/personal-webpage/
+
+You may play the course for free and share links to it.
+
+You may not copy, modify, republish or sell the course or parts of it,
+including its texts, exercises, pictures and code, without written permission
+from the author. Rights that the law gives you, such as quotation, are not
+affected.
+
+Exception: the font Archivo (fonts/archivo.woff2) is not covered by these
+terms. It belongs to The Archivo Project Authors and is licensed under the
+SIL Open Font License, Version 1.1. See fonts/OFL.txt.
