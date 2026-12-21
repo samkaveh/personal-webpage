@@ -38,3 +38,4 @@ h1, h2 { font-stretch: 84%; font-weight: 700; line-height: 1.12; margin: 0; text
 .jump { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 26px; }
 .apart { border-top: 2px solid var(--ink); margin-top: 30px; padding-top: 24px; } .apart h2 { font-size: 32px; margin-bottom: 8px; } .apart p { max-width: 64ch; margin: 0 0 8px; }
 .hero .by { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 18px; font-size: 16px; color: var(--ink2); }
+.hero .legal { margin-top: 8px; font-size: 14px; line-height: 1.5; color: var(--ink2); }

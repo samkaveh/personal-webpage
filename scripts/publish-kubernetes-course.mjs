@@ -8,7 +8,7 @@ import { join, resolve } from "node:path";
 const from = resolve(process.argv[2] || join(import.meta.dirname, "../../kubernetes_course"));
 const to = join(import.meta.dirname, "../public/courses/kubernetes");
 const URL = "https://samkaveh.github.io/personal-webpage/courses/kubernetes/";
-const COPY = ["css", "fonts", "assets"];
+const COPY = ["css", "fonts", "assets", "LICENSE.txt"];
 const SCRIPTS = ["js", "lib", "lessons"];
 
 for (const f of ["index.html", ...COPY, ...SCRIPTS]) {
@@ -32,7 +32,7 @@ execFileSync(
 );
 
 const html = readFileSync(join(from, "index.html"), "utf8");
-const head = `<!-- The Harbour. Copyright (c) 2026 Sam Kaveh. -->
+const head = `<!-- The Harbour. Copyright (c) 2026 Sam Kaveh. All rights reserved. See LICENSE.txt. -->
 <meta name="author" content="Sam Kaveh">
 <link rel="icon" href="../../favicon.ico">
 <link rel="canonical" href="${URL}">
