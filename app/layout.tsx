@@ -108,15 +108,11 @@ export default function RootLayout({
         <Motion />
         <main id="main">{children}</main>
         <SiteFooter />
-        <Script src="https://www.googletagmanager.com/gtag/js?id=G-EV51J1SKL9" />
-        <Script id="google-analytics">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-EV51J1SKL9');
-          `}
-        </Script>
+        <Script
+          src="https://cloud.umami.is/script.js"
+          data-website-id="f9833427-05c9-462f-8753-c3b1a447baad"
+          data-domains="samkaveh.github.io"
+        />
       </body>
     </html>
   );
