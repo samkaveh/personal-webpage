@@ -43,5 +43,12 @@ const head = `<!-- The Harbour. Copyright (c) 2026 Sam Kaveh. All rights reserve
 <meta property="og:image" content="${new globalThis.URL("../../art/harbour.jpg", URL)}">
 </head>`;
 if (html.split("</head>").length !== 2) throw new Error("index.html has no single </head>");
-writeFileSync(join(to, "index.html"), html.replace("</head>", () => head));
+// Statistics exist only in the published copy: the course itself must work without a network.
+const START = '<script src="js/start.js"></script>';
+if (html.split(START).length !== 2) throw new Error("index.html does not load js/start.js exactly once");
+cpSync(join(import.meta.dirname, "kubernetes-course-track.js"), join(to, "js/track.js"));
+const stats = `${START}
+<script src="js/track.js"></script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="f9833427-05c9-462f-8753-c3b1a447baad" data-domains="samkaveh.github.io" data-auto-track="false"></script>`;
+writeFileSync(join(to, "index.html"), html.replace("</head>", () => head).replace(START, () => stats));
 console.log(`published ${files.length} scripts to ${to}`);
