@@ -34,6 +34,7 @@ execFileSync(
 const html = readFileSync(join(from, "index.html"), "utf8");
 const head = `<!-- The Harbour. Copyright (c) 2026 Sam Kaveh. All rights reserved. See LICENSE.txt. -->
 <meta name="author" content="Sam Kaveh">
+<meta name="google-site-verification" content="n2up1pVjkkCWc2WdU1EGSJJFnCuuNlFFOc8HOEJ_cJ8" />
 <link rel="icon" href="../../favicon.ico">
 <link rel="canonical" href="${URL}">
 <meta property="og:type" content="website">
