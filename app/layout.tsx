@@ -46,6 +46,9 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary",
   },
+  verification: {
+    google: "n2up1pVjkkCWc2WdU1EGSJJFnCuuNlFFOc8HOEJ_cJ8",
+  },
   alternates: {
     types: {
       "application/rss+xml": [{ url: "/feed.xml", title: "Sam Kaveh — Writing" }],
